@@ -2,7 +2,7 @@
 
 **Hulas Smart Fabricator** is a free mobile web app for fabricators who work with Hulas Metal Crafts Ltd. stainless steel pipes and tubes (Biratnagar, Nepal).
 
-Live app: https://chrisnamishra.github.io/HMC-SMART-FEBRICATOR/
+Live app: https://chrisnamishra.github.io/HMC-SMART-FABRICATOR/
 
 ## What fabricators can do
 
